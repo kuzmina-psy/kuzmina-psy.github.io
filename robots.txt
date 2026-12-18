@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://kuzmina-psy.github.io/sitemap.xml
